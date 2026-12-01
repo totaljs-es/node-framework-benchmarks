@@ -1,0 +1,38 @@
+{
+  "schema": "node-framework-benchmarks-receipt-v1",
+  "classification": "measurement",
+  "integrity": "verified-against-installed-inputs",
+  "reviewed": false,
+  "sourceCommit": "3ae4b5a4820a58ce653358b79cf5e4bfe87f1bc2",
+  "repository": "totaljs-es/node-framework-benchmarks",
+  "workflowUrl": "https://github.com/totaljs-es/node-framework-benchmarks/actions/runs/46728294213/attempts/1",
+  "runId": "46728294213",
+  "attempt": "1",
+  "workload": "upstream",
+  "rawSha256": "239e3de78e3ea41932d2feb644bc9e9934eb1186178d69c6ad927c151ff237ec",
+  "node": "v24.15.0",
+  "runner": {
+    "os": "Linux",
+    "arch": "X64",
+    "image": "ubuntu24",
+    "imageVersion": "20261122.23.1"
+  },
+  "container": {
+    "imageId": "sha256:0a7c50670585481897e42cc3a3d71f13f5e01097f40e9c24ce28484573f9932d",
+    "baseImage": "node:24.15.0-bookworm",
+    "cpus": 2,
+    "memoryBytes": 2147483648,
+    "swapBytes": 2147483648,
+    "network": "none",
+    "generatorColocated": true
+  },
+  "machine": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cores": 4,
+    "ramBytes": 16760320000,
+    "platform": "linux",
+    "release": "7.0.0-1020-azure",
+    "arch": "x64"
+  },
+  "completedAt": "2026-12-01T21:09:35.424Z"
+}

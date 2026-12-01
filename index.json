@@ -2,6 +2,18 @@
   "schema": 1,
   "campaigns": [
     {
+      "id": "46728294213-1",
+      "completedAt": "2026-12-01T21:09:45.442Z",
+      "sourceCommit": "3ae4b5a4820a58ce653358b79cf5e4bfe87f1bc2",
+      "workloads": [
+        "catalog",
+        "hello",
+        "upstream",
+        "validate"
+      ],
+      "summary": "runs/46728294213-1/summary.json"
+    },
+    {
       "id": "45349100360-1",
       "completedAt": "2026-11-24T09:07:42.820Z",
       "sourceCommit": "bbcea920c4c38728ed145aa23e568421dbee0fab",
